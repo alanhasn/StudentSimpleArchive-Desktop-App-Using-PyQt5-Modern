@@ -1,0 +1,12 @@
+# Student Archive — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Core GUI
+PyQt5>=5.15.0
+
+# Testing
+pytest>=7.0.0
+pytest-qt>=4.2.0   # for future Qt-specific tests
+
+# Optional: password hashing upgrade path
+# bcrypt>=4.0.0    # recommended for production
